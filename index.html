@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f6f2ea" />
+    <title>France — Voyages hors sentiers</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Accueil France">
+        <span class="brand-mark">F</span>
+        <span>France</span>
+      </a>
+      <nav class="nav" aria-label="Navigation principale">
+        <a class="active" href="#destinations">Destinations</a>
+        <a href="#experiences">Expériences</a>
+        <a href="#inspiration">Inspiration</a>
+      </nav>
+      <button class="menu-button" type="button" aria-label="Ouvrir le menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </header>
+
+    <main>
+      <section class="hero" id="destinations">
+        <div class="hero-copy">
+          <p class="eyebrow">VOYAGER AUTREMENT EN FRANCE</p>
+          <h1>Découvrez<br />la France <em>vivante</em></h1>
+          <p class="hero-lead">
+            Des villages secrets aux grandes villes d'art, vivez une France authentique,
+            curieuse et généreuse.
+          </p>
+          <a class="primary-button" href="#inspiration">
+            Trouver mon inspiration
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+
+        <div class="hero-gallery" aria-label="Paysages français">
+          <article class="hero-card hero-card-main">
+            <img
+              src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=1000&q=88"
+              alt="Tour Eiffel au-dessus des toits de Paris"
+            />
+            <div class="card-caption">
+              <span>01</span>
+              <div>
+                <strong>Paris</strong>
+                <small>La ville lumière</small>
+              </div>
+            </div>
+          </article>
+          <article class="hero-card hero-card-small">
+            <img
+              src="https://images.unsplash.com/photo-1530789253388-582c481c54b0?auto=format&fit=crop&w=700&q=88"
+              alt="Coucher de soleil au bord de mer"
+            />
+          </article>
+        </div>
+      </section>
+
+      <section class="journey-strip" id="experiences" aria-label="Sélectionner un voyage">
+        <button class="strip-item" type="button" data-filter="nature">
+          <span class="strip-index">01</span>
+          <span class="strip-name">Nature</span>
+          <span class="strip-arrow">↗</span>
+        </button>
+        <button class="strip-item" type="button" data-filter="culture">
+          <span class="strip-index">02</span>
+          <span class="strip-name">Culture</span>
+          <span class="strip-arrow">↗</span>
+        </button>
+        <button class="strip-item" type="button" data-filter="saveurs">
+          <span class="strip-index">03</span>
+          <span class="strip-name">Saveurs</span>
+          <span class="strip-arrow">↗</span>
+        </button>
+        <button class="strip-item" type="button" data-filter="littoral">
+          <span class="strip-index">04</span>
+          <span class="strip-name">Littoral</span>
+          <span class="strip-arrow">↗</span>
+        </button>
+      </section>
+
+      <section class="inspiration" id="inspiration">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">NOS IDÉES D'ÉVASION</p>
+            <h2>Choisissez votre <em>terrain de jeu</em></h2>
+          </div>
+          <p>Des escapades pensées pour prendre le temps, rencontrer et s'émerveiller.</p>
+        </div>
+
+        <div class="destination-grid">
+          <article class="destination-card tall" data-category="culture">
+            <img
+              src="https://images.unsplash.com/photo-1530841377438-2b235f1cae6e?auto=format&fit=crop&w=900&q=85"
+              alt="Ruelles historiques de Provence"
+            />
+            <div class="destination-overlay">
+              <span>Culture</span>
+              <h3>Provence</h3>
+              <p>Villages perchés & lumière dorée</p>
+            </div>
+          </article>
+          <article class="destination-card" data-category="nature">
+            <img
+              src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=900&q=85"
+              alt="Montagnes alpines"
+            />
+            <div class="destination-overlay">
+              <span>Nature</span>
+              <h3>Les Alpes</h3>
+              <p>Altitude & grands espaces</p>
+            </div>
+          </article>
+          <article class="destination-card" data-category="littoral">
+            <img
+              src="https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=900&q=85"
+              alt="Falaises face à la mer"
+            />
+            <div class="destination-overlay">
+              <span>Littoral</span>
+              <h3>Normandie</h3>
+              <p>Falaises & villages de pêcheurs</p>
+            </div>
+          </article>
+          <article class="destination-card wide" data-category="saveurs">
+            <img
+              src="https://images.unsplash.com/photo-1472396961693-142e6e269027?auto=format&fit=crop&w=1000&q=85"
+              alt="Paysage de campagne verdoyante"
+            />
+            <div class="destination-overlay">
+              <span>Saveurs</span>
+              <h3>Bordeaux</h3>
+              <p>Châteaux & arts de vivre</p>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <a class="brand footer-brand" href="#" aria-label="Accueil France">
+        <span class="brand-mark">F</span>
+        <span>France</span>
+      </a>
+      <p>Le temps retrouvé.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
